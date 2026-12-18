@@ -1,0 +1,14 @@
+{
+  "name": "xhs-original-extractor-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小红书笔记原图提取器 · 单元测试与 Playwright 端到端验证",
+  "scripts": {
+    "test:unit": "node unit-bridge.js && node unit-background.js",
+    "test:e2e": "node e2e.js",
+    "test": "node unit-bridge.js && node unit-background.js && node e2e.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

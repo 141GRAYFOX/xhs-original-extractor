@@ -1,0 +1,22 @@
+# 本地打包与解压产物
+dist/
+*.zip
+*.crx
+*.pem
+
+# 依赖与测试临时目录
+node_modules/
+tests/node_modules/
+tests/ext-test/
+tests/downloads/
+tests/_*
+tests/report.json
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WorkBuddy 预览标注文件
+*.miora
